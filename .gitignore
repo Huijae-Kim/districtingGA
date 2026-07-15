@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.ipynb_checkpoints/
+
+.DS_Store
+.venv/
+.venv312/
+build/
+dist/
+*.egg-info/
+
+districtingGA_data/
+* copy.ipynb

@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "districtingGA"
+version = "0.1.0"
+description = "Operator-first GA components for districting problems."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "geopandas>=0.14",
+  "matplotlib>=3.8",
+  "networkx>=3.2",
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "pyogrio>=0.7",
+  "pyproj>=3.6",
+  "pymoo>=0.6",
+  "requests>=2.31",
+  "scipy>=1.11",
+  "shapely>=2.0",
+]
+
+[tool.setuptools]
+packages = [
+  "districtingGA",
+  "districtingGA.configurations",
+  "districtingGA.core",
+  "districtingGA.operators",
+  "districtingGA.operators.crossover",
+  "districtingGA.operators.mutation",
+  "districtingGA.operators.repair",
+  "districtingGA.operators.sampling",
+  "districtingGA.problems",
+]
+
+[tool.setuptools.package-dir]
+districtingGA = "."

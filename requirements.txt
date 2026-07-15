@@ -1,0 +1,11 @@
+geopandas>=0.14
+matplotlib>=3.8
+networkx>=3.2
+numpy>=1.26
+pandas>=2.1
+pyogrio>=0.7
+pyproj>=3.6
+pymoo>=0.6
+requests>=2.31
+scipy>=1.11
+shapely>=2.0
